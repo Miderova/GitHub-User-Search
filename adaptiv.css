@@ -1,0 +1,42 @@
+
+@media (max-width: 480px) {
+    .search-input{
+        flex: none;
+    }
+  .container {
+    padding: 15px;
+    margin-block: 20px;
+  }
+
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .user-info-container p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .repos-container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 900px;
+  }
+
+  .repos-container {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
